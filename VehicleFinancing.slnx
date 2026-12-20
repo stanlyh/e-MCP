@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VehicleFinancing.Core/VehicleFinancing.Core.csproj" />
+    <Project Path="src/VehicleFinancing.McpServer/VehicleFinancing.McpServer.csproj" />
+  </Folder>
+</Solution>
